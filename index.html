@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>우도 — 제주의 작은 섬, 푸른 여름의 결</title>
+  <meta name="description" content="제주 동쪽 끝, 소처럼 누운 작은 섬. 우도(牛島)에서 만나는 푸른 여름의 결, 입출도 정보부터 숨은 명소, 로컬 맛집까지." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..900,30..100&family=Space+Grotesk:wght@300..700&family=Noto+Serif+KR:wght@300..900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ───── NAV ───── -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand">
+      <span class="nav__mark">U</span>
+      <span class="nav__name">UDO · <em>woo·do</em></span>
+    </a>
+    <nav class="nav__links" aria-label="섹션 이동">
+      <a href="#story">Story</a>
+      <a href="#nature">Nature</a>
+      <a href="#access">Access</a>
+      <a href="#highlights">Highlights</a>
+      <a href="#play">Play</a>
+      <a href="#map">Map</a>
+      <a href="#voices">Voices</a>
+    </nav>
+    <a href="#guestbook" class="nav__cta">방명록 남기기 →</a>
+  </header>
+
+  <!-- ───── HERO ───── -->
+  <section class="hero" id="top">
+    <div class="hero__media">
+      <img src="images/aerial.png" alt="우도 항공샷" class="hero__img" />
+      <div class="hero__veil"></div>
+      <div class="hero__grain" aria-hidden="true"></div>
+    </div>
+
+    <div class="hero__inner">
+      <div class="hero__eyebrow">
+        <span class="dot"></span>
+        <span>Jeju · East Sea · Issue 06 / Summer 2026</span>
+      </div>
+
+      <h1 class="hero__title">
+        <span class="hero__title-line one">소처럼 누운</span>
+        <span class="hero__title-line two"><em>섬,</em> 우도</span>
+      </h1>
+
+      <p class="hero__sub">
+        성산항에서 단 15분.<br />
+        바다를 건너면, 한 박자 느려지는 또 다른 제주가 있다.
+      </p>
+
+      <div class="hero__meta">
+        <div><span>면적</span><strong>6.18 km²</strong></div>
+        <div><span>해안선</span><strong>17 km</strong></div>
+        <div><span>기온</span><strong>24°C</strong></div>
+        <div><span>해수온</span><strong>22°C</strong></div>
+      </div>
+
+      <button class="hero__play" id="heroPlay" aria-label="영상 재생">
+        <span class="hero__play-icon">▶</span>
+        <span class="hero__play-label">
+          <em>Watch the Film</em>
+          <span>1분 30초 — 우도의 여름</span>
+        </span>
+      </button>
+    </div>
+
+    <div class="hero__scroll">
+      <span></span> Scroll
+    </div>
+  </section>
+
+  <!-- ───── STORY ───── -->
+  <section class="section story" id="story">
+    <div class="section__head">
+      <span class="kicker">01 · Story</span>
+      <h2 class="display">
+        섬은 <em>소</em>의 모습으로<br />바다 위에 누워 있다.
+      </h2>
+    </div>
+
+    <div class="story__grid">
+      <div class="story__copy">
+        <p class="lead">
+          제주 본섬에서 동쪽으로 3.5km. 하늘에서 내려다본 섬은 누워 있는 한 마리 소를 닮았다.
+          그래서 사람들은 이 섬을 <strong>우도(牛島)</strong>라 불렀다.
+        </p>
+        <p>
+          조선 숙종 23년(1697), 국마장(國馬場)이 들어서며 사람의 발길이 시작되었고,
+          1844년 진사 김석린이 입도해 마을을 일군 이래로
+          해녀의 물질 소리와 보리밭 파도가 함께 자라났다.
+        </p>
+        <p>
+          검은 현무암 위로 부서지는 흰 포말, 산호 가루로 빛나는 백사장, 그리고
+          섬 동쪽 끝에서 매일 새로 떠오르는 등대 불빛 ―
+          우도의 여름은, 그렇게 천천히 깊어진다.
+        </p>
+
+        <div class="story__pull">
+          <span>“</span>
+          섬에 들어서면 시계가 한 박자 늦어진다.<br />
+          그것이 우도가 가르쳐준 첫 번째 문장이었다.
+        </div>
+      </div>
+
+      <figure class="story__photo">
+        <img src="images/coast.png" alt="우도 해안 마을과 방파제" />
+        <figcaption>
+          <span>01</span> 하고수동 해안의 여름 — 현무암 방파제와 마을의 풍경
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ───── NATURE / GALLERY (BENTO) ───── -->
+  <section class="section nature" id="nature">
+    <div class="section__head section__head--split">
+      <div>
+        <span class="kicker">02 · Nature</span>
+        <h2 class="display">푸른 여름의 결,<br /><em>여덟 개의 풍경.</em></h2>
+      </div>
+      <p class="section__desc">
+        현무암 절벽에서 산호 백사장까지 — 우도의 자연은 단 한 시간 안에
+        여덟 개의 표정을 보여준다. 자전거 한 대로도 충분한 거리,
+        그 안에 담긴 풍경의 진폭은 뜻밖에도 깊다.
+      </p>
+    </div>
+
+    <div class="bento">
+      <figure class="bento__cell bento--a reveal">
+        <img src="images/sunrise.png" alt="성산일출봉을 배경으로 한 우도의 바다" />
+        <figcaption>
+          <span class="cap__no">N · 01</span>
+          <h3>성산일출봉을 마주하는 자리</h3>
+          <p>섬의 서쪽 끝, 우도에서 보는 일출봉은 본섬에서 보던 그것과 다르다.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="bento__cell bento--b reveal">
+        <img src="images/lighthouse.png" alt="우도 등대" />
+        <figcaption>
+          <span class="cap__no">N · 02</span>
+          <h3>우도 등대</h3>
+          <p>1906년부터 자리를 지킨 빛. 등대공원의 산책로가 그 곁을 두른다.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="bento__cell bento--c reveal">
+        <img src="images/beach1.png" alt="하고수동 해수욕장" />
+        <figcaption>
+          <span class="cap__no">N · 03</span>
+          <h3>하고수동 해수욕장</h3>
+          <p>에메랄드빛 얕은 바다, 백사장은 산호 가루로 반짝인다.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="bento__cell bento--d reveal">
+        <img src="images/haenyeo.png" alt="해녀상이 있는 백사장" />
+        <figcaption>
+          <span class="cap__no">N · 04</span>
+          <h3>해녀의 바다</h3>
+          <p>섬을 지킨 두 번째 사람들 — 물질하는 어머니의 호흡이 닿은 자리.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ───── ACCESS ───── -->
+  <section class="section access" id="access">
+    <div class="section__head section__head--split">
+      <div>
+        <span class="kicker">03 · Access</span>
+        <h2 class="display"><em>입도</em>와 <em>출도</em>,<br />그 사이의 시간표.</h2>
+      </div>
+      <p class="section__desc">
+        우도는 연중 운항하지만 시즌과 기상에 따라 시간표가 달라진다.
+        여행 전, 출발 항구의 운항 정보를 한 번 더 확인하자.
+      </p>
+    </div>
+
+    <div class="access__grid">
+
+      <article class="card card--bezel">
+        <header class="card__head">
+          <span class="card__no">A · 01</span>
+          <h3>출항 — 성산항 / 종달항</h3>
+        </header>
+        <div class="ferry">
+          <div class="ferry__row">
+            <span class="ferry__label">성산항 → 우도(천진항)</span>
+            <span class="ferry__time">매 30분 간격</span>
+          </div>
+          <div class="ferry__row">
+            <span class="ferry__label">첫 배</span>
+            <span class="ferry__time">08:00</span>
+          </div>
+          <div class="ferry__row">
+            <span class="ferry__label">막 배 (성수기)</span>
+            <span class="ferry__time">18:30</span>
+          </div>
+          <div class="ferry__row">
+            <span class="ferry__label">막 배 (비수기)</span>
+            <span class="ferry__time">17:00</span>
+          </div>
+          <div class="ferry__row">
+            <span class="ferry__label">소요 시간</span>
+            <span class="ferry__time">약 15분</span>
+          </div>
+        </div>
+        <p class="note">기상 악화 시 결항 — 당일 항만청 운항 정보 확인 필수.</p>
+      </article>
+
+      <article class="card card--bezel">
+        <header class="card__head">
+          <span class="card__no">A · 02</span>
+          <h3>섬 안의 이동</h3>
+        </header>
+        <ul class="bullets">
+          <li><strong>전기 자전거</strong><span>가장 자유로운 선택. 천진항 인근 대여소에서 종일 2.5만원 선.</span></li>
+          <li><strong>전동 스쿠터</strong><span>연인·동행자 1인 추천. 면허 확인 필수.</span></li>
+          <li><strong>순환 버스</strong><span>해안 일주 코스, 1일권으로 자유 승하차.</span></li>
+          <li><strong>도보</strong><span>천진항 ↔ 검멀레 약 2km. 산책 코스로 적당.</span></li>
+        </ul>
+        <p class="note">개인 차량은 일부 시기 입도 제한. 입도 전 반드시 확인.</p>
+      </article>
+
+      <article class="card card--bezel access__season">
+        <header class="card__head">
+          <span class="card__no">A · 03</span>
+          <h3>계절의 권유</h3>
+        </header>
+        <div class="season">
+          <div><span>봄</span>
+            <p>유채, 쪽파꽃 — 섬이 가장 노랗게 물드는 때</p>
+          </div>
+          <div class="on"><span>여름</span>
+            <p>해수욕·스노클링·자전거. 가장 길고 푸른 시간</p>
+          </div>
+          <div><span>가을</span>
+            <p>땅콩 수확. 노을이 가장 진한 계절</p>
+          </div>
+          <div><span>겨울</span>
+            <p>인적 드문 등대. 사색의 섬</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ───── HIGHLIGHTS (가족 / 맛집 / 숨은명소) ───── -->
+  <section class="section highlights" id="highlights">
+    <div class="section__head">
+      <span class="kicker">04 · Highlights</span>
+      <h2 class="display">
+        목적이 다르면<br /><em>섬도 다르게 펼쳐진다.</em>
+      </h2>
+    </div>
+
+    <div class="hl__grid">
+
+      <article class="hl__card hl--family reveal">
+        <div class="hl__photo"><img src="images/beach1.png" alt="가족 여행 — 하고수동" /></div>
+        <div class="hl__body">
+          <span class="hl__tag">FAMILY</span>
+          <h3>아이와 함께, <em>가족 여행</em></h3>
+          <p>
+            얕고 잔잔한 <strong>하고수동 해수욕장</strong>에서 물놀이를,
+            <strong>등대공원</strong> 산책로에서 짧은 트레킹을,
+            <strong>해녀박물관</strong>에서 작은 체험을 더하면 하루가 알맞게 채워진다.
+          </p>
+          <ul>
+            <li>하고수동 해수욕장 — 수심 얕음, 안전</li>
+            <li>등대공원 — 유모차 통행 가능 일부 구간</li>
+            <li>땅콩 아이스크림 체험 — 섬 일주 중 한 번</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="hl__card hl--food reveal">
+        <div class="hl__photo"><img src="images/haenyeo.png" alt="로컬 맛집 — 해녀의 바다" /></div>
+        <div class="hl__body">
+          <span class="hl__tag">LOCAL TASTE</span>
+          <h3>섬의 식탁, <em>로컬 맛집</em></h3>
+          <p>
+            우도 땅콩으로 만든 <strong>땅콩 아이스크림</strong>,
+            해녀가 그 날 잡은 해산물로 차린 <strong>전복 보말 칼국수</strong>,
+            그리고 검은 화산석 위에 익힌 <strong>흑돼지 구이</strong>.
+          </p>
+          <ul>
+            <li>땅콩 아이스크림 — 천진리 일대 노포</li>
+            <li>보말칼국수 — 하고수동 해변가</li>
+            <li>해물 짬뽕 — 우도반점 (전화 783-1117)</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="hl__card hl--hidden reveal">
+        <div class="hl__photo"><img src="images/lighthouse.png" alt="숨은 명소 — 우도 등대" /></div>
+        <div class="hl__body">
+          <span class="hl__tag">HIDDEN</span>
+          <h3>관광객이 모르는, <em>숨은 명소</em></h3>
+          <p>
+            섬 동쪽 절벽 아래의 <strong>검멀레 동굴(동안경굴)</strong>,
+            한적한 <strong>비양도 산책길</strong>,
+            그리고 등대공원 너머 후해석벽 — 사진가의 자리.
+          </p>
+          <ul>
+            <li>검멀레 동굴 — 간조 시각 확인 필수</li>
+            <li>비양도 — 다리로 이어진 작은 부속섬</li>
+            <li>후해석벽 — 일몰 30분 전 도착</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ───── PLAY ───── -->
+  <section class="section play" id="play">
+    <div class="section__head section__head--split">
+      <div>
+        <span class="kicker">05 · Play</span>
+        <h2 class="display">우도에서 <em>즐기다</em>.</h2>
+      </div>
+      <p class="section__desc">
+        해변에서, 자전거 위에서, 해 질 녘 등대 아래에서 — 우도가 권하는 일곱 가지의 시간.
+      </p>
+    </div>
+
+    <ul class="play__list">
+      <li class="play__item reveal"><span>01</span>
+        <h4>해안 자전거 일주</h4>
+        <p>17km, 약 2시간. 동쪽 해안에서 바람을 가장 정직하게 만난다.</p>
+      </li>
+      <li class="play__item reveal"><span>02</span>
+        <h4>스노클링</h4>
+        <p>하고수동·산호사해수욕장. 얕고 맑아 초보자에게 알맞다.</p>
+      </li>
+      <li class="play__item reveal"><span>03</span>
+        <h4>해녀 체험</h4>
+        <p>현역 해녀와 함께하는 짧은 물질 시연 + 해산물 시식.</p>
+      </li>
+      <li class="play__item reveal"><span>04</span>
+        <h4>등대 야경</h4>
+        <p>해 진 후의 등대공원 — 인적이 빠지면 별이 더 또렷해진다.</p>
+      </li>
+      <li class="play__item reveal"><span>05</span>
+        <h4>땅콩 아이스크림</h4>
+        <p>섬에서만 먹을 수 있는, 살짝 짭조름한 단맛.</p>
+      </li>
+      <li class="play__item reveal"><span>06</span>
+        <h4>비양도 산책</h4>
+        <p>차 없이 걷는 30분. 작은 등대와 갯바위 풍경.</p>
+      </li>
+      <li class="play__item reveal"><span>07</span>
+        <h4>일출봉 마주보기</h4>
+        <p>섬 서쪽 끝, 본섬을 가장 아름답게 바라보는 자리.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ───── MAP ───── -->
+  <section class="section mapsec" id="map">
+    <div class="section__head section__head--split">
+      <div>
+        <span class="kicker">06 · Map</span>
+        <h2 class="display">섬을 한 눈에.</h2>
+      </div>
+      <p class="section__desc">
+        우도는 작지만 다층적이다. 한 장의 지도 위에 그날의 동선을 그려보는 것도
+        여행의 한 부분 — 천진항에서 시작해, 섬을 한 바퀴 돌아 다시 천진항으로.
+      </p>
+    </div>
+
+    <div class="map__grid">
+      <figure class="map__illust card--bezel">
+        <img src="images/map.png" alt="우도 일러스트 지도" />
+        <figcaption>일러스트 지도 — 주요 포인트와 마을 표기</figcaption>
+      </figure>
+
+      <aside class="map__naver card--bezel">
+        <h3>네이버 지도에서 보기</h3>
+        <p>실시간 도로 정보·항로 정보가 필요하다면 네이버 지도에서 우도를 열어보세요.</p>
+        <a class="btn btn--primary" href="https://map.naver.com/p/entry/place/13491787?c=15.00,0,0,0,dh" target="_blank"
+          rel="noopener noreferrer">
+          네이버 지도 열기 ↗
+        </a>
+        <ul class="map__pins">
+          <li><span>P1</span> 천진항 (입도·출도 거점)</li>
+          <li><span>P2</span> 하고수동 해수욕장</li>
+          <li><span>P3</span> 검멀레 동굴 (동안경굴)</li>
+          <li><span>P4</span> 우도 등대공원</li>
+          <li><span>P5</span> 비양도 / 후해석벽</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ───── VIDEO ───── -->
+  <section class="section videosec" id="video">
+    <div class="section__head">
+      <span class="kicker">07 · Film</span>
+      <h2 class="display">움직이는 우도,<br /><em>1분 30초의 여름.</em></h2>
+    </div>
+
+    <div class="video__wrap card--bezel">
+      <div class="video__frame">
+        <iframe id="ytFrame" src="https://www.youtube.com/embed/ZEAIBJhHyP0?si=w5R_kPUdR0deQMtE" title="우도 — Udo, Jeju"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+
+      <div class="video__copy">
+        <h4>영상 요약 <span>· Summary</span></h4>
+        <p class="video__sum" id="videoSummary" data-collapsed="true">
+          <span class="lines">
+            드론으로 담아낸 우도의 항공 풍경에서 영상은 시작된다. 푸른 바다 위에 길게 누운 섬,
+            하늘에서 내려다본 검은 현무암 해안과 에메랄드빛 얕은 바다가 대비를 이룬다.
+          </span>
+          <span class="lines">
+            이어지는 장면은 천진항으로 들어오는 도항선, 자전거를 빌려 해안 도로를 달리는 여행자,
+            하고수동 해수욕장에서 물놀이하는 가족의 모습이다. 산호사 해변의 흰 모래와
+            햇살에 비친 바다의 색이 영상의 가장 밝은 한 장면을 만든다.
+          </span>
+          <span class="lines hide-when-collapsed">
+            중반부에는 우도의 사람들이 등장한다. 평생을 물질해 온 해녀의 호흡, 검멀레 해변
+            노점에서 끓여내는 보말칼국수, 땅콩밭의 바람 — 일하는 섬의 표정이 차분하게 이어진다.
+            섬은 단지 풍경이 아니라, 누군가의 일상이라는 사실을 영상은 잊지 않는다.
+          </span>
+          <span class="lines hide-when-collapsed">
+            후반부에 카메라는 등대공원으로 향한다. 해 질 녘 빛이 절벽을 비추고, 등대의 흰 기둥
+            위로 노을이 깊게 번진다. 마지막 장면은 다시 항공샷 — 작아지는 섬 위로 한 줄의
+            자막이 떠오른다. <em>“우도는, 천천히 도는 하루다.”</em>
+          </span>
+        </p>
+        <button class="more-btn" id="moreBtn" aria-expanded="false" aria-controls="videoSummary">
+          <span class="more-btn__label">더보기</span>
+          <span class="more-btn__icon">↓</span>
+        </button>
+
+        <ul class="video__chips">
+          <li>#드론영상</li>
+          <li>#하고수동</li>
+          <li>#해녀</li>
+          <li>#등대공원</li>
+          <li>#일몰</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── SNS / VOICES ───── -->
+  <section class="section voices" id="voices">
+    <div class="section__head section__head--split">
+      <div>
+        <span class="kicker">08 · Voices</span>
+        <h2 class="display">사람들이 본 <em>우도.</em></h2>
+      </div>
+      <p class="section__desc">
+        인스타그램과 유튜브 쇼츠에서 가장 많은 추천을 받은 우도 콘텐츠 4편.
+        썸네일을 눌러 원본을 확인하고, 방문객들의 짧은 후기를 함께 살펴보세요.
+      </p>
+    </div>
+
+    <div class="voices__grid">
+
+      <!-- Instagram 1 -->
+      <article class="vcard reveal">
+        <a class="vcard__thumb" href="https://www.instagram.com/explore/tags/%EC%9A%B0%EB%8F%84/" target="_blank"
+          rel="noopener noreferrer">
+          <img src="images/beach1.png" alt="Instagram — 우도 해변" />
+          <span class="vcard__badge ig">Instagram · Reels</span>
+          <span class="vcard__play">▶</span>
+        </a>
+        <div class="vcard__body">
+          <h4>“여름의 가장 푸른 페이지”</h4>
+          <p class="vcard__meta">@jeju_summer · ❤︎ 12.4k · 💬 312</p>
+          <p class="vcard__excerpt">
+            하고수동에서 보낸 4시간. 사람이 빠지는 평일 오후가 가장 좋다는 것 — 우도는 시간을 골라야 한다.
+          </p>
+          <div class="vcard__reviews">
+            <div><span>★★★★★</span> “바다 색이 진짜 이래요.” — kj_min</div>
+            <div><span>★★★★☆</span> “주차가 좀 어렵지만 갈 만함.” — sora.99</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Instagram 2 -->
+      <article class="vcard reveal">
+        <a class="vcard__thumb" href="https://www.instagram.com/explore/tags/udoisland/" target="_blank"
+          rel="noopener noreferrer">
+          <img src="images/haenyeo.png" alt="Instagram — 해녀상" />
+          <span class="vcard__badge ig">Instagram · Reels</span>
+          <span class="vcard__play">▶</span>
+        </a>
+        <div class="vcard__body">
+          <h4>“해녀의 자리, 우도의 어머니”</h4>
+          <p class="vcard__meta">@haenyeo_diary · ❤︎ 8.7k · 💬 198</p>
+          <p class="vcard__excerpt">
+            섬을 지킨 두 번째 사람들. 사진이 아니라 호흡으로 기억해야 할 풍경이라는 걸 우도에서 배운다.
+          </p>
+          <div class="vcard__reviews">
+            <div><span>★★★★★</span> “해녀박물관도 같이 추천해요.” — ye0n_</div>
+            <div><span>★★★★★</span> “보말칼국수가 진짜 좋았어요.” — moon.tide</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Shorts 1 -->
+      <article class="vcard reveal">
+        <a class="vcard__thumb"
+          href="https://www.youtube.com/results?search_query=%EC%9A%B0%EB%8F%84+%EC%87%BC%EC%B8%A0&sp=EgIYAQ%253D%253D"
+          target="_blank" rel="noopener noreferrer">
+          <img src="images/aerial.png" alt="YouTube Shorts — 우도 항공샷" />
+          <span class="vcard__badge yt">YouTube · Shorts</span>
+          <span class="vcard__play">▶</span>
+        </a>
+        <div class="vcard__body">
+          <h4>“하늘에서 본 우도 60초”</h4>
+          <p class="vcard__meta">@drone.jeju · 👍 41k · 👁 980k</p>
+          <p class="vcard__excerpt">
+            드론으로 한 바퀴 — 섬은 정말 누운 소처럼 보인다. 짧지만 우도의 지형을 가장 빠르게 이해할 수 있는 영상.
+          </p>
+          <div class="vcard__reviews">
+            <div><span>★★★★★</span> “한 번에 이해됨, 항공샷 최고.” — taeho.kr</div>
+            <div><span>★★★★☆</span> “음악이 좀 큼.” — jiwoo.92</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Shorts 2 -->
+      <article class="vcard reveal">
+        <a class="vcard__thumb"
+          href="https://www.youtube.com/results?search_query=%EC%9A%B0%EB%8F%84+%ED%92%8D%EA%B2%BD&sp=EgIYAQ%253D%253D"
+          target="_blank" rel="noopener noreferrer">
+          <img src="images/sunrise.png" alt="YouTube Shorts — 우도 풍경" />
+          <span class="vcard__badge yt">YouTube · Shorts</span>
+          <span class="vcard__play">▶</span>
+        </a>
+        <div class="vcard__body">
+          <h4>“우도에서 본 일출봉, 30초”</h4>
+          <p class="vcard__meta">@island.frame · 👍 28k · 👁 612k</p>
+          <p class="vcard__excerpt">
+            본섬에서 보던 일출봉이 아니다. 우도 서쪽 끝, 가장 좋은 자리는 비밀처럼 알려져 있다.
+          </p>
+          <div class="vcard__reviews">
+            <div><span>★★★★★</span> “해 뜨기 30분 전 도착 강추.” — sky_sun</div>
+            <div><span>★★★★★</span> “완전 영화 같은 컷.” — yura.k</div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ───── GUESTBOOK / COMMENTS ───── -->
+  <section class="section guestbook" id="guestbook">
+    <div class="section__head">
+      <span class="kicker">09 · Guestbook</span>
+      <h2 class="display">당신의 <em>우도</em>를 남겨주세요.</h2>
+    </div>
+
+    <div class="gb__wrap card--bezel">
+      <div class="gb__auth" id="gbAuth">
+        <p class="gb__auth-label">SNS로 로그인하고 댓글을 남길 수 있어요.</p>
+        <div class="gb__buttons">
+          <button class="sso sso--kakao" data-provider="Kakao">
+            <span class="sso__dot"></span> Kakao로 시작하기
+          </button>
+          <button class="sso sso--naver" data-provider="Naver">
+            <span class="sso__dot"></span> Naver로 시작하기
+          </button>
+          <button class="sso sso--google" data-provider="Google">
+            <span class="sso__dot"></span> Google로 시작하기
+          </button>
+        </div>
+        <p class="gb__note">데모 페이지 — 로그인 시 익명 닉네임이 부여됩니다.</p>
+      </div>
+
+      <div class="gb__editor hidden" id="gbEditor">
+        <div class="gb__user">
+          <div class="gb__avatar" id="gbAvatar">U</div>
+          <div>
+            <strong id="gbNick">방문자</strong>
+            <span id="gbProv">via —</span>
+          </div>
+          <button class="gb__logout" id="gbLogout">로그아웃</button>
+        </div>
+        <textarea id="gbInput" placeholder="우도에서 받은 인상을 한 문장으로 남겨주세요…" rows="3" maxlength="280"></textarea>
+        <div class="gb__editor-bottom">
+          <span id="gbCount">0 / 280</span>
+          <button class="btn btn--primary" id="gbSubmit">댓글 남기기</button>
+        </div>
+      </div>
+
+      <ul class="gb__list" id="gbList">
+        <li class="gb__item">
+          <div class="gb__avatar gb__avatar--seed1">서</div>
+          <div class="gb__body">
+            <header><strong>서연</strong><span>via Naver · 2일 전</span></header>
+            <p>자전거로 한 바퀴, 두 시간이면 충분했어요. 등대공원 노을은 꼭 보세요.</p>
+          </div>
+        </li>
+        <li class="gb__item">
+          <div class="gb__avatar gb__avatar--seed2">민</div>
+          <div class="gb__body">
+            <header><strong>민호</strong><span>via Kakao · 5일 전</span></header>
+            <p>땅콩 아이스크림이 진짜였습니다. 짭조름한 끝맛이 우도였어요.</p>
+          </div>
+        </li>
+        <li class="gb__item">
+          <div class="gb__avatar gb__avatar--seed3">유</div>
+          <div class="gb__body">
+            <header><strong>유진</strong><span>via Google · 1주 전</span></header>
+            <p>아이와 함께 갔는데 하고수동이 정말 안전해서 좋았어요. 다시 가고 싶은 섬.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ───── FOOTER ───── -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="nav__mark">U</span>
+        <h4>UDO · <em>woo·do</em></h4>
+        <p>제주 동쪽 끝, 작은 섬의 큰 결.</p>
+      </div>
+      <nav class="footer__nav">
+        <div>
+          <h5>섹션</h5>
+          <a href="#story">Story</a>
+          <a href="#nature">Nature</a>
+          <a href="#access">Access</a>
+          <a href="#highlights">Highlights</a>
+        </div>
+        <div>
+          <h5>안내</h5>
+          <a href="https://map.naver.com/p/entry/place/13491787" target="_blank" rel="noopener noreferrer">네이버 지도</a>
+          <a href="#video">영상</a>
+          <a href="#voices">SNS</a>
+          <a href="#guestbook">방명록</a>
+        </div>
+        <div>
+          <h5>발행</h5>
+          <span>Issue 06 — Summer 2026</span>
+          <span>편집 · 사진 / 우도관광협의회</span>
+          <span>© Udo Webzine. All rights reserved.</span>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <span>섬에 들어서면 시계가 한 박자 늦어진다 — 그것이 우도.</span>
+      <a href="#top">맨 위로 ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
